@@ -1,7 +1,1647 @@
 {
- "maj": "2026-11-29T03:37:39.515818Z",
+ "maj": "2026-11-29T12:38:47.248680Z",
  "salon": "1245400913473179732",
  "messages": [
+  {
+   "id": "1576577759558242305",
+   "t": "2026-11-29T12:37:09.277000+00:00",
+   "auteur": "Logs - Vente run",
+   "texte": "Vente run\nVente de 300x Pétrole Raffiné pour 3000$ par Dagobert Michel. 1500$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": 3000,
+   "type": "vente"
+  },
+  {
+   "id": "1576577011676086424",
+   "t": "2026-11-29T12:34:10.968000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **42x Pétrole Raffiné** par Pablito Reyes\njobId : 76\njobName : Oil RoxWood",
+   "nom": "42x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576576498784276642",
+   "t": "2026-11-29T12:32:08.685000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **382x Pétrole Raffiné** par Daryl Jenckin\njobId : 76\njobName : Oil RoxWood",
+   "nom": "382x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576576486511611999",
+   "t": "2026-11-29T12:32:05.759000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 40x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3084.51, 6814.38, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : oil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "depot"
+  },
+  {
+   "id": "1576575987125325866",
+   "t": "2026-11-29T12:30:06.696000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **300x Pétrole Raffiné** par Dagobert Michel\njobId : 76\njobName : Oil RoxWood\nCraft\nFabrication de **260x Pétrole Raffiné** par Pablito Reyes\njobId : 76\njobName : Oil RoxWood",
+   "nom": "300x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576574988637577367",
+   "t": "2026-11-29T12:26:08.638000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 33x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3085.07, 6815.71, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : oil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "depot"
+  },
+  {
+   "id": "1576574734840242187",
+   "t": "2026-11-29T12:25:08.128000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 58x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3085.07, 6815.71, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : oil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "depot"
+  },
+  {
+   "id": "1576574486797488169",
+   "t": "2026-11-29T12:24:08.990000+00:00",
+   "auteur": "Logs - Vente run",
+   "texte": "Vente run\nVente de 744x Pétrole Raffiné pour 7440$ par Marco Sanchez. 3720$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": 7440,
+   "type": "vente"
+  },
+  {
+   "id": "1576574479088488459",
+   "t": "2026-11-29T12:24:07.152000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **370x Pétrole Raffiné** par Darian Nguyen\njobId : 76\njobName : Oil RoxWood",
+   "nom": "370x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576574232278728779",
+   "t": "2026-11-29T12:23:08.308000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 141x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.97, 6515.38, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5668\nplayerDiscord : 1338776295575912581\nplayerName : Darian589\nplayerCharacter : Darian Nguyen\nplayerId : 287377\nitemId : refinedoil\nCoffre\ndépot de 19x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3085.07, 6815.71, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\n",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576573981241118865",
+   "t": "2026-11-29T12:22:08.456000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 58x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3085.07, 6815.71, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : oil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "depot"
+  },
+  {
+   "id": "1576573720649138258",
+   "t": "2026-11-29T12:21:06.326000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 17x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3085.07, 6815.71, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : oil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "depot"
+  },
+  {
+   "id": "1576573469942878380",
+   "t": "2026-11-29T12:20:06.553000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 58x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3085.07, 6815.71, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : oil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "depot"
+  },
+  {
+   "id": "1576572965678743595",
+   "t": "2026-11-29T12:18:06.327000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 58x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3085.07, 6815.71, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : oil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "depot"
+  },
+  {
+   "id": "1576572461569286316",
+   "t": "2026-11-29T12:16:06.138000+00:00",
+   "auteur": "Logs- Spawn un véhicule",
+   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 5763\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nvehiclePlate : IL4818AV\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576572207058911244",
+   "t": "2026-11-29T12:15:05.458000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 17x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3085.07, 6815.71, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : oil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "depot"
+  },
+  {
+   "id": "1576571955790872577",
+   "t": "2026-11-29T12:14:05.551000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5763\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576571202363986200",
+   "t": "2026-11-29T12:11:05.920000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 117x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1851.15, 6514.92, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\na retiré 117x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1851.14, 6514.92, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\npla",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576570202491981868",
+   "t": "2026-11-29T12:07:07.532000+00:00",
+   "auteur": "Logs - Vente run",
+   "texte": "Vente run\nVente de 744x Pétrole Raffiné pour 7440$ par Marco Sanchez. 3720$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": 7440,
+   "type": "vente"
+  },
+  {
+   "id": "1576569192570945657",
+   "t": "2026-11-29T12:03:06.748000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **176x Pétrole Raffiné** par John Doé\njobId : 76\njobName : Oil RoxWood",
+   "nom": "176x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576569189341073521",
+   "t": "2026-11-29T12:03:05.978000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 149x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1849.21, 6514.94, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5244\nplayerDiscord : 1288909147080757319\nplayerName : SoggyBeetle8372\nplayerCharacter : John Doé\nplayerId : 385223\nitemId : refinedoil\nCoffre\ndépot de 149x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1850.22, 6514.54, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5244\nplayerDiscord : 12889091470807",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576568442021224611",
+   "t": "2026-11-29T12:00:07.803000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **382x Pétrole Raffiné** par Daryl Jenckin\njobId : 76\njobName : Oil RoxWood",
+   "nom": "382x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576568436220502080",
+   "t": "2026-11-29T12:00:06.420000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 4x AloeVera dans le coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : _aloevera\nCoffre\na retiré 2x Bateau De Sushis du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429379112\nplayerN",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "depot"
+  },
+  {
+   "id": "1576568186583646291",
+   "t": "2026-11-29T11:59:06.902000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 1x Carte de collection du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : collectionCard\nCoffre\na retiré 2x Carte de collection du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "recolte"
+  },
+  {
+   "id": "1576568182670364764",
+   "t": "2026-11-29T11:59:05.969000+00:00",
+   "auteur": "Logs- Spawn un véhicule",
+   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 5682\nplayerDiscord : 1240705941461139589\nplayerName : FuzzyTurtle4048\nplayerCharacter : Pablito Reyes\nplayerId : 386835\nvehiclePlate : DO6888RF\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576568109337153707",
+   "t": "2026-11-29T11:58:48.485000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 2x Carte de collection du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : collectionCard\nCoffre\na retiré 1x Carte de collection du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "recolte"
+  },
+  {
+   "id": "1576568100307083386",
+   "t": "2026-11-29T11:58:46.332000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 1x Carte de collection du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : collectionCard\nCoffre\na retiré 7x Carte de collection du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "recolte"
+  },
+  {
+   "id": "1576568082426761372",
+   "t": "2026-11-29T11:58:42.069000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 5x Carte de collection du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : collectionCard\nCoffre\na retiré 10x Carte de collection du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 94854222142",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "recolte"
+  },
+  {
+   "id": "1576568073995952350",
+   "t": "2026-11-29T11:58:40.059000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 9x Carte de collection du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : collectionCard\nCoffre\na retiré 2x Document du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429379112\nplay",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "recolte"
+  },
+  {
+   "id": "1576568054094233696",
+   "t": "2026-11-29T11:58:35.314000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 6x Carte de collection du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : collectionCard\nCoffre\na retiré 1x Document du coffre de l'entreprise (Oil RoxWood) (13844)\nposition : -3090.45, 6818.60, 44.73\ntargetPosition : -3090.06, 6818.50, 43.97\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5688\nplayerDiscord : 948542221429379112\nplay",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "recolte"
+  },
+  {
+   "id": "1576568047039418408",
+   "t": "2026-11-29T11:58:33.632000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 13x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1850.39, 6515.87, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\ndépot de 13x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13838)\nposition : -1842.58, 6520.85, 16.73\ntargetPosition : -1842.58, 6521.16, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\n",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "recolte"
+  },
+  {
+   "id": "1576567933256335554",
+   "t": "2026-11-29T11:58:06.504000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 116x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1850.68, 6514.94, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\ndépot de 116x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13838)\nposition : -1842.84, 6520.87, 16.73\ntargetPosition : -1842.58, 6521.16, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 82652697920484148",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576567931779817584",
+   "t": "2026-11-29T11:58:06.152000+00:00",
+   "auteur": "Logs- Spawn un véhicule",
+   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 5570\nplayerDiscord : 1217280117923905538\nplayerName : FuzzyCrab0768\nplayerCharacter : Dagobert Michel\nplayerId : 386724\nvehiclePlate : AY0298ZV\njobId : 76\njobName : Oil RoxWood\nSpawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 5682\nplayerDiscord : 1240705941461139589\nplayerName : FuzzyTurtle4048\nplayerCharacter : Pablito Reyes\nplayerId : 386835\nvehiclePlate : CT2926BI\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576567930483769387",
+   "t": "2026-11-29T11:58:05.843000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5688\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576567897109823560",
+   "t": "2026-11-29T11:57:57.886000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 116x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1850.55, 6514.34, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\ndépot de 116x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13838)\nposition : -1843.00, 6520.58, 16.73\ntargetPosition : -1842.58, 6521.16, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 82652697920484148",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576567679391899726",
+   "t": "2026-11-29T11:57:05.978000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 57x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1850.27, 6514.83, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\na retiré 116x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1840.80, 6523.64, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576567677588209686",
+   "t": "2026-11-29T11:57:05.548000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5570\nplayerDiscord : 1217280117923905538\nplayerName : FuzzyCrab0768\nplayerCharacter : Dagobert Michel\nplayerId : 386724\njobId : 76\njobName : Oil RoxWood\nPrise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5682\nplayerDiscord : 1240705941461139589\nplayerName : FuzzyTurtle4048\nplayerCharacter : Pablito Reyes\nplayerId : 386835\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576567428253622349",
+   "t": "2026-11-29T11:56:06.102000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 62x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.91, 6518.64, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\ndépot de 62x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1840.77, 6523.74, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\n",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576567174284452002",
+   "t": "2026-11-29T11:55:05.551000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5668\nplayerDiscord : 1338776295575912581\nplayerName : Darian589\nplayerCharacter : Darian Nguyen\nplayerId : 287377\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576566935380828221",
+   "t": "2026-11-29T11:54:08.592000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **148x Pétrole Raffiné** par John Doé\njobId : 76\njobName : Oil RoxWood",
+   "nom": "148x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576566929353875572",
+   "t": "2026-11-29T11:54:07.155000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 116x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1841.29, 6523.29, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\na retiré 116x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.94, 6518.43, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 82652697920484148",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576566678089634017",
+   "t": "2026-11-29T11:53:07.249000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 116x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1850.61, 6515.02, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\ndépot de 68x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1850.61, 6515.02, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576566670950924441",
+   "t": "2026-11-29T11:53:05.547000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nfin de service (Oil RoxWood)\nplayerNetId : 5133\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576566599337648289",
+   "t": "2026-11-29T11:52:48.473000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 116x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.64, 6519.14, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\ndépot de 116x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1840.51, 6523.60, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 82652697920484148",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576566433893322855",
+   "t": "2026-11-29T11:52:09.028000+00:00",
+   "auteur": "Logs -  Recrutement",
+   "texte": "Recrutements\nBooskap Ba a été renvoyé de l'entreprise Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\ntargetPlayerDiscord : 513525283719217152\ntargetPlayerName : BoldSnaily0553\ntargetPlayerId : 385179\ntargetPlayerCharacter : Booskap Ba\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576566419683021003",
+   "t": "2026-11-29T11:52:05.640000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 116x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.94, 6518.48, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\ndépot de 116x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1841.01, 6523.86, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 82652697920484148",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576566402544832512",
+   "t": "2026-11-29T11:52:01.554000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 116x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.67, 6518.19, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\ndépot de 116x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1841.29, 6523.57, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 82652697920484148",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576566171702927508",
+   "t": "2026-11-29T11:51:06.517000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 116x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.24, 6518.69, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\ndépot de 116x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1841.01, 6523.58, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 82652697920484148",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576565939955040267",
+   "t": "2026-11-29T11:50:11.264000+00:00",
+   "auteur": "Logs - Vente run",
+   "texte": "Vente run\nVente de 744x Pétrole Raffiné pour 7440$ par Marco Sanchez. 3720$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": 7440,
+   "type": "vente"
+  },
+  {
+   "id": "1576565431500677303",
+   "t": "2026-11-29T11:48:10.039000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **324x Pétrole Raffiné** par Jack Berthier\njobId : 76\njobName : Oil RoxWood",
+   "nom": "324x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576565417655402555",
+   "t": "2026-11-29T11:48:06.738000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 148x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.77, 6518.64, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5133\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil\nCoffre\ndépot de 28x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.52, 6518.53, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5133\nplayerDiscord : 1987892523293",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576565162037477419",
+   "t": "2026-11-29T11:47:05.794000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 148x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.80, 6518.94, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5133\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576563651102376007",
+   "t": "2026-11-29T11:41:05.559000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nfin de service (Oil RoxWood)\nplayerNetId : 4922\nplayerDiscord : 1226472675971436614\nplayerName : Jason Palmer┃Visum\nplayerCharacter : Jason Palmer\nplayerId : 362532\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576562911063572521",
+   "t": "2026-11-29T11:38:09.120000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **250x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "250x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576562648575901773",
+   "t": "2026-11-29T11:37:06.538000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\na retiré 114x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1849.82, 6514.85, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : refinedoil\nCoffre\na retiré 44x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1849.78, 6514.92, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplay",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576562148492972256",
+   "t": "2026-11-29T11:35:07.309000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **186x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "186x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576561639015325829",
+   "t": "2026-11-29T11:33:05.840000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nfin de service (Oil RoxWood)\nplayerNetId : 5208\nplayerDiscord : 612206513200562196\nplayerName : LoudCat8750\nplayerCharacter : Gérard Smith\nplayerId : 273365\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576561151024701501",
+   "t": "2026-11-29T11:31:09.494000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **76x Pétrole Raffiné** par Gérard Smith\njobId : 76\njobName : Oil RoxWood",
+   "nom": "76x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576561146209501236",
+   "t": "2026-11-29T11:31:08.346000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 143x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13849)\nposition : -1845.30, 6515.72, 16.73\ntargetPosition : -1844.79, 6516.31, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5208\nplayerDiscord : 612206513200562196\nplayerName : LoudCat8750\nplayerCharacter : Gérard Smith\nplayerId : 273365\nitemId : refinedoil\nCoffre\ndépot de 64x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13849)\nposition : -1845.30, 6515.72, 16.73\ntargetPosition : -1844.79, 6516.31, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5208\nplayerDiscord : 6122065132005621",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576560884157784206",
+   "t": "2026-11-29T11:30:05.868000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 143x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13849)\nposition : -1845.30, 6515.72, 16.73\ntargetPosition : -1844.79, 6516.31, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5208\nplayerDiscord : 612206513200562196\nplayerName : LoudCat8750\nplayerCharacter : Gérard Smith\nplayerId : 273365\nitemId : refinedoil\nCoffre\ndépot de 143x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13849)\nposition : -1845.30, 6515.72, 16.73\ntargetPosition : -1844.79, 6516.31, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5208\nplayerDiscord : 612206513200562",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576560644671668277",
+   "t": "2026-11-29T11:29:08.770000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **382x Pétrole Raffiné** par Daryl Jenckin\njobId : 76\njobName : Oil RoxWood\nCraft\nFabrication de **324x Pétrole Raffiné** par John Doé\njobId : 76\njobName : Oil RoxWood",
+   "nom": "382x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576560634819248233",
+   "t": "2026-11-29T11:29:06.421000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 149x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1849.78, 6514.60, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5244\nplayerDiscord : 1288909147080757319\nplayerName : SoggyBeetle8372\nplayerCharacter : John Doé\nplayerId : 385223\nitemId : refinedoil\nCoffre\ndépot de 149x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1850.22, 6514.51, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5244\nplayerDiscord : 12889091470807",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576559390331510787",
+   "t": "2026-11-29T11:24:09.712000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **72x Pétrole Raffiné** par Gérard Smith\njobId : 76\njobName : Oil RoxWood\nCraft\nFabrication de **56x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "72x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576558647750823987",
+   "t": "2026-11-29T11:21:12.667000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **322x Pétrole Raffiné** par Jack Berthier\njobId : 76\njobName : Oil RoxWood",
+   "nom": "322x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576558628083736669",
+   "t": "2026-11-29T11:21:07.978000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 145x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.90, 6518.80, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5133\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil\nCoffre\ndépot de 32x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.33, 6518.77, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5133\nplayerDiscord : 1987892523293",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576558368854773841",
+   "t": "2026-11-29T11:20:06.173000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 145x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.80, 6518.86, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5133\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576557867216011305",
+   "t": "2026-11-29T11:18:06.573000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **370x Pétrole Raffiné** par Darian Nguyen\njobId : 76\njobName : Oil RoxWood",
+   "nom": "370x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576557864724602937",
+   "t": "2026-11-29T11:18:05.979000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 141x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.18, 6514.52, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5183\nplayerDiscord : 1338776295575912581\nplayerName : Darian589\nplayerCharacter : Darian Nguyen\nplayerId : 287377\nitemId : refinedoil\nCoffre\ndépot de 88x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1846.15, 6513.93, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5183\nplayerDiscord : 1338776295575912",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576557612726620354",
+   "t": "2026-11-29T11:17:05.898000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 141x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.69, 6514.89, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5183\nplayerDiscord : 1338776295575912581\nplayerName : Darian589\nplayerCharacter : Darian Nguyen\nplayerId : 287377\nitemId : refinedoil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576557116490256607",
+   "t": "2026-11-29T11:15:07.586000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **94x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "94x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576556101619556466",
+   "t": "2026-11-29T11:11:05.622000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5396\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576555860619165858",
+   "t": "2026-11-29T11:10:08.163000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **98x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "98x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576555849738879067",
+   "t": "2026-11-29T11:10:05.569000+00:00",
+   "auteur": "Logs- Spawn un véhicule",
+   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 4922\nplayerDiscord : 1226472675971436614\nplayerName : Jason Palmer┃Visum\nplayerCharacter : Jason Palmer\nplayerId : 362532\nvehiclePlate : AY4705SJ\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576555362373607435",
+   "t": "2026-11-29T11:08:09.372000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **304x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "304x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576555348502913206",
+   "t": "2026-11-29T11:08:06.065000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 82x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1842.96, 6518.89, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472675971436614\nplayerName : Jason Palmer┃Visum\nplayerCharacter : Jason Palmer\nplayerId : 362532\nitemId : refinedoil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576555107066323086",
+   "t": "2026-11-29T11:07:08.502000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **298x Pétrole Raffiné** par Gérard Smith\njobId : 76\njobName : Oil RoxWood",
+   "nom": "298x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576555097670951015",
+   "t": "2026-11-29T11:07:06.262000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 111x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.33, 6518.29, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472675971436614\nplayerName : Jason Palmer┃Visum\nplayerCharacter : Jason Palmer\nplayerId : 362532\nitemId : refinedoil\nCoffre\ndépot de 111x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.33, 6518.52, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576553849018257509",
+   "t": "2026-11-29T11:02:08.560000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **108x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "108x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576552586964766852",
+   "t": "2026-11-29T10:57:07.663000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **70x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "70x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576552082029412383",
+   "t": "2026-11-29T10:55:07.277000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **324x Pétrole Raffiné** par Jack Berthier\njobId : 76\njobName : Oil RoxWood",
+   "nom": "324x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576551824285237473",
+   "t": "2026-11-29T10:54:05.826000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 147x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.31, 6518.62, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5133\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil\nCoffre\ndépot de 147x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.70, 6518.60, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5133\nplayerDiscord : 198789252329",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576551319966064714",
+   "t": "2026-11-29T10:52:05.587000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nfin de service (Oil RoxWood)\nplayerNetId : 5196\nplayerDiscord : 377179662172028930\nplayerName : QuietAnt0438\nplayerCharacter : Jeff Beaumont\nplayerId : 382764\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576550834811052133",
+   "t": "2026-11-29T10:50:09.917000+00:00",
+   "auteur": "Logs - Vente run",
+   "texte": "Vente run\nVente de 324x Pétrole Raffiné pour 3240$ par John Doé. 1620$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": 3240,
+   "type": "vente"
+  },
+  {
+   "id": "1576550828913983489",
+   "t": "2026-11-29T10:50:08.511000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **382x Pétrole Raffiné** par Daryl Jenckin\njobId : 76\njobName : Oil RoxWood",
+   "nom": "382x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576550570427158559",
+   "t": "2026-11-29T10:49:06.883000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **324x Pétrole Raffiné** par Jeff Beaumont\njobId : 76\njobName : Oil RoxWood",
+   "nom": "324x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576550564983214234",
+   "t": "2026-11-29T10:49:05.585000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 151x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.61, 6517.79, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5196\nplayerDiscord : 377179662172028930\nplayerName : QuietAnt0438\nplayerCharacter : Jeff Beaumont\nplayerId : 382764\nitemId : refinedoil\nCoffre\ndépot de 151x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.61, 6517.79, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5196\nplayerDiscord : 3771796621720",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576550319440138281",
+   "t": "2026-11-29T10:48:07.043000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **370x Pétrole Raffiné** par Darian Nguyen\njobId : 76\njobName : Oil RoxWood",
+   "nom": "370x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576550315434442906",
+   "t": "2026-11-29T10:48:06.088000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 141x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1846.18, 6515.10, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5183\nplayerDiscord : 1338776295575912581\nplayerName : Darian589\nplayerCharacter : Darian Nguyen\nplayerId : 287377\nitemId : refinedoil\nCoffre\ndépot de 141x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1846.04, 6515.46, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5183\nplayerDiscord : 133877629557591",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576548809062744226",
+   "t": "2026-11-29T10:42:06.941000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **58x Pétrole Raffiné** par John Doé\njobId : 76\njobName : Oil RoxWood",
+   "nom": "58x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576547807018360968",
+   "t": "2026-11-29T10:38:08.035000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **122x Pétrole Raffiné** par John Doé\njobId : 76\njobName : Oil RoxWood",
+   "nom": "122x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576547310870204478",
+   "t": "2026-11-29T10:36:09.744000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **162x Pétrole Raffiné** par Gérard Smith\njobId : 76\njobName : Oil RoxWood",
+   "nom": "162x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576547308441698541",
+   "t": "2026-11-29T10:36:09.165000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 145x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13849)\nposition : -1845.22, 6515.79, 16.73\ntargetPosition : -1844.79, 6516.31, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5208\nplayerDiscord : 612206513200562196\nplayerName : LoudCat8750\nplayerCharacter : Gérard Smith\nplayerId : 273365\nitemId : refinedoil\nCoffre\ndépot de 145x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13849)\nposition : -1845.22, 6515.79, 16.73\ntargetPosition : -1844.79, 6516.31, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5208\nplayerDiscord : 612206513200562",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576547044829692027",
+   "t": "2026-11-29T10:35:06.315000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 145x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13849)\nposition : -1845.15, 6515.78, 16.73\ntargetPosition : -1844.79, 6516.31, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5208\nplayerDiscord : 612206513200562196\nplayerName : LoudCat8750\nplayerCharacter : Gérard Smith\nplayerId : 273365\nitemId : refinedoil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576546044391461026",
+   "t": "2026-11-29T10:31:07.792000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **144x Pétrole Raffiné** par John Doé\njobId : 76\njobName : Oil RoxWood",
+   "nom": "144x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576545288720486431",
+   "t": "2026-11-29T10:28:07.626000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **322x Pétrole Raffiné** par Jack Berthier\njobId : 76\njobName : Oil RoxWood",
+   "nom": "322x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576545287604801681",
+   "t": "2026-11-29T10:28:07.360000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 145x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1845.01, 6518.60, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5133\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil\nCoffre\ndépot de 32x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.15, 6518.57, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5133\nplayerDiscord : 1987892523293",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576545038706544801",
+   "t": "2026-11-29T10:27:08.018000+00:00",
+   "auteur": "Logs - Vente run",
+   "texte": "Vente run\nVente de 32x Pétrole Raffiné pour 320$ par Marco Sanchez. 160$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": 320,
+   "type": "vente"
+  },
+  {
+   "id": "1576545029873344608",
+   "t": "2026-11-29T10:27:05.912000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 145x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.73, 6518.82, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5133\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576544538204569664",
+   "t": "2026-11-29T10:25:08.689000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 110x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.36, 6518.44, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472675971436614\nplayerName : Jason Palmer┃Visum\nplayerCharacter : Jason Palmer\nplayerId : 362532\nitemId : refinedoil\nCoffre\ndépot de 110x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.38, 6518.33, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576544281026494506",
+   "t": "2026-11-29T10:24:07.373000+00:00",
+   "auteur": "Logs - Vente run",
+   "texte": "Vente run\nVente de 522x Pétrole Raffiné pour 5220$ par Marco Sanchez. 2610$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": 5220,
+   "type": "vente"
+  },
+  {
+   "id": "1576544278442676234",
+   "t": "2026-11-29T10:24:06.757000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **88x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "88x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576543770651136011",
+   "t": "2026-11-29T10:22:05.690000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nfin de service (Oil RoxWood)\nplayerNetId : 5234\nplayerDiscord : 715788859811561515\nplayerName : JumpyFish9521\nplayerCharacter : Seamus Irish\nplayerId : 386371\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576543526341316809",
+   "t": "2026-11-29T10:21:07.442000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **324x Pétrole Raffiné** par Jeff Beaumont\njobId : 76\njobName : Oil RoxWood",
+   "nom": "324x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576543521991823461",
+   "t": "2026-11-29T10:21:06.405000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 26x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.38, 6518.06, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5196\nplayerDiscord : 377179662172028930\nplayerName : QuietAnt0438\nplayerCharacter : Jeff Beaumont\nplayerId : 382764\nitemId : refinedoil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576543268554940418",
+   "t": "2026-11-29T10:20:05.981000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 149x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.38, 6518.06, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5196\nplayerDiscord : 377179662172028930\nplayerName : QuietAnt0438\nplayerCharacter : Jeff Beaumont\nplayerId : 382764\nitemId : refinedoil\nCoffre\ndépot de 149x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.38, 6518.06, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5196\nplayerDiscord : 3771796621720",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576543034739400806",
+   "t": "2026-11-29T10:19:10.235000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **368x Pétrole Raffiné** par Darian Nguyen\njobId : 76\njobName : Oil RoxWood",
+   "nom": "368x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576542763829297155",
+   "t": "2026-11-29T10:18:05.645000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 137x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1846.67, 6513.94, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5183\nplayerDiscord : 1338776295575912581\nplayerName : Darian589\nplayerCharacter : Darian Nguyen\nplayerId : 287377\nitemId : refinedoil\nCoffre\ndépot de 141x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1846.67, 6513.94, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5183\nplayerDiscord : 133877629557591",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576542513119105198",
+   "t": "2026-11-29T10:17:05.871000+00:00",
+   "auteur": "Logs- Spawn un véhicule",
+   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 5234\nplayerDiscord : 715788859811561515\nplayerName : JumpyFish9521\nplayerCharacter : Seamus Irish\nplayerId : 386371\nvehiclePlate : AY0298ZV\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576542512124797152",
+   "t": "2026-11-29T10:17:05.634000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5234\nplayerDiscord : 715788859811561515\nplayerName : JumpyFish9521\nplayerCharacter : Seamus Irish\nplayerId : 386371\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576542263490642065",
+   "t": "2026-11-29T10:16:06.355000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **110x Pétrole Raffiné** par Gérard Smith\njobId : 76\njobName : Oil RoxWood",
+   "nom": "110x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576541762850259056",
+   "t": "2026-11-29T10:14:06.993000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **382x Pétrole Raffiné** par Daryl Jenckin\njobId : 76\njobName : Oil RoxWood\nCraft\nFabrication de **54x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "382x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576541002318217368",
+   "t": "2026-11-29T10:11:05.668000+00:00",
+   "auteur": "Logs- Spawn un véhicule",
+   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 5244\nplayerDiscord : 1288909147080757319\nplayerName : SoggyBeetle8372\nplayerCharacter : John Doé\nplayerId : 385223\nvehiclePlate : AS5715VX\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576540757320536206",
+   "t": "2026-11-29T10:10:07.256000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **44x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "44x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576540750642946211",
+   "t": "2026-11-29T10:10:05.664000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5244\nplayerDiscord : 1288909147080757319\nplayerName : SoggyBeetle8372\nplayerCharacter : John Doé\nplayerId : 385223\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576540505595183348",
+   "t": "2026-11-29T10:09:07.240000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **210x Pétrole Raffiné** par Gérard Smith\njobId : 76\njobName : Oil RoxWood",
+   "nom": "210x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576539749831671829",
+   "t": "2026-11-29T10:06:07.052000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **140x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "140x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576539241213857837",
+   "t": "2026-11-29T10:04:05.788000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **108x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "108x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576538485668712459",
+   "t": "2026-11-29T10:01:05.652000+00:00",
+   "auteur": "Logs- Spawn un véhicule",
+   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 5133\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nvehiclePlate : GB1899JF\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576538233742037115",
+   "t": "2026-11-29T10:00:05.588000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5133\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576537228690063392",
+   "t": "2026-11-29T09:56:05.965000+00:00",
+   "auteur": "Logs- Spawn un véhicule",
+   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 5196\nplayerDiscord : 377179662172028930\nplayerName : QuietAnt0438\nplayerCharacter : Jeff Beaumont\nplayerId : 382764\nvehiclePlate : XP1606YE\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576536989073801327",
+   "t": "2026-11-29T09:55:08.836000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **54x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "54x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576536975836446761",
+   "t": "2026-11-29T09:55:05.680000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5196\nplayerDiscord : 377179662172028930\nplayerName : QuietAnt0438\nplayerCharacter : Jeff Beaumont\nplayerId : 382764\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576536472368980144",
+   "t": "2026-11-29T09:53:05.644000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5208\nplayerDiscord : 612206513200562196\nplayerName : LoudCat8750\nplayerCharacter : Gérard Smith\nplayerId : 273365\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576536220677316720",
+   "t": "2026-11-29T09:52:05.636000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5183\nplayerDiscord : 1338776295575912581\nplayerName : Darian589\nplayerCharacter : Darian Nguyen\nplayerId : 287377\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576532957508665525",
+   "t": "2026-11-29T09:39:07.636000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **380x Pétrole Raffiné** par Daryl Jenckin\njobId : 76\njobName : Oil RoxWood",
+   "nom": "380x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576532700809142333",
+   "t": "2026-11-29T09:38:06.434000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **32x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "32x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576531948359262309",
+   "t": "2026-11-29T09:35:07.036000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **70x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "70x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576531192608591883",
+   "t": "2026-11-29T09:32:06.851000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 87x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1842.95, 6518.94, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472675971436614\nplayerName : Jason Palmer┃Visum\nplayerCharacter : Jason Palmer\nplayerId : 362532\nitemId : refinedoil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576530940602097766",
+   "t": "2026-11-29T09:31:06.768000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **304x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "304x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576530938417119274",
+   "t": "2026-11-29T09:31:06.247000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 108x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.03, 6518.81, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472675971436614\nplayerName : Jason Palmer┃Visum\nplayerCharacter : Jason Palmer\nplayerId : 362532\nitemId : refinedoil\nCoffre\ndépot de 109x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.27, 6518.62, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576530692739825735",
+   "t": "2026-11-29T09:30:07.673000+00:00",
+   "auteur": "Logs - Vente run",
+   "texte": "Vente run\nVente de 320x Pétrole Raffiné pour 3200$ par Gérard Smith. 1600$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": 3200,
+   "type": "vente"
+  },
+  {
+   "id": "1576530688457576609",
+   "t": "2026-11-29T09:30:06.652000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **70x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "70x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576529431709618339",
+   "t": "2026-11-29T09:25:07.020000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **70x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "70x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576528926451437589",
+   "t": "2026-11-29T09:23:06.557000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **320x Pétrole Raffiné** par Gérard Smith\njobId : 76\njobName : Oil RoxWood",
+   "nom": "320x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576528422484578466",
+   "t": "2026-11-29T09:21:06.402000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **128x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "128x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576523889599582259",
+   "t": "2026-11-29T09:03:05.678000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5075\nplayerDiscord : 1016997286909329468\nplayerName : PaleSnaily9147\nplayerCharacter : Daryl Jenckin\nplayerId : 153419\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576521625761882224",
+   "t": "2026-11-29T08:54:05.937000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 90x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1849.78, 6514.30, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4976\nplayerDiscord : 1383749459866812476\nplayerName : QuickBat6585\nplayerCharacter : Marco Sanchez\nplayerId : 142012\nitemId : refinedoil",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576521385419743344",
+   "t": "2026-11-29T08:53:08.635000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **98x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "98x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576521379476545589",
+   "t": "2026-11-29T08:53:07.218000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 140x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1850.90, 6515.74, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4976\nplayerDiscord : 1383749459866812476\nplayerName : QuickBat6585\nplayerCharacter : Marco Sanchez\nplayerId : 142012\nitemId : refinedoil\nCoffre\ndépot de 140x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1849.87, 6514.64, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4976\nplayerDiscord : 138374945986",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576521375303077970",
+   "t": "2026-11-29T08:53:06.223000+00:00",
+   "auteur": "Logs- Spawn un véhicule",
+   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 5055\nplayerDiscord : 612206513200562196\nplayerName : LoudCat8750\nplayerCharacter : Gérard Smith\nplayerId : 273365\nvehiclePlate : FE3726MZ\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576521373063577792",
+   "t": "2026-11-29T08:53:05.689000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5055\nplayerDiscord : 612206513200562196\nplayerName : LoudCat8750\nplayerCharacter : Gérard Smith\nplayerId : 273365\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576521124173316327",
+   "t": "2026-11-29T08:52:06.349000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **48x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "48x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576520869960749139",
+   "t": "2026-11-29T08:51:05.740000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 108x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.64, 6518.14, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472675971436614\nplayerName : Jason Palmer┃Visum\nplayerCharacter : Jason Palmer\nplayerId : 362532\nitemId : refinedoil\nCoffre\ndépot de 108x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.73, 6517.96, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576519863222927482",
+   "t": "2026-11-29T08:47:05.715000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **202x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood\nCraft\nFabrication de **54x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "202x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576518608673316917",
+   "t": "2026-11-29T08:42:06.607000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **200x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "200x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576517601797083147",
+   "t": "2026-11-29T08:38:06.549000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **70x Pétrole Raffiné** par Marco Sanchez\njobId : 76\njobName : Oil RoxWood",
+   "nom": "70x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576513073148207255",
+   "t": "2026-11-29T08:20:06.835000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **146x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "146x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576512818164007007",
+   "t": "2026-11-29T08:19:06.042000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 107x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.20, 6518.54, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472675971436614\nplayerName : Jason Palmer┃Visum\nplayerCharacter : Jason Palmer\nplayerId : 362532\nitemId : refinedoil\nCoffre\ndépot de 107x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.15, 6518.98, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576512062446764113",
+   "t": "2026-11-29T08:16:05.865000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 4976\nplayerDiscord : 1383749459866812476\nplayerName : QuickBat6585\nplayerCharacter : Marco Sanchez\nplayerId : 142012\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576511314736447529",
+   "t": "2026-11-29T08:13:07.597000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **156x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "156x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576504767759257744",
+   "t": "2026-11-29T07:47:06.676000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **302x Pétrole Raffiné** par Jason Palmer\njobId : 76\njobName : Oil RoxWood",
+   "nom": "302x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576504513412731014",
+   "t": "2026-11-29T07:46:06.035000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 106x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.78, 6517.85, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472675971436614\nplayerName : Jason Palmer┃Visum\nplayerCharacter : Jason Palmer\nplayerId : 362532\nitemId : refinedoil\nCoffre\ndépot de 106x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.15, 6518.33, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 4922\nplayerDiscord : 1226472",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576498473941864551",
+   "t": "2026-11-29T07:22:06.113000+00:00",
+   "auteur": "Logs- Spawn un véhicule",
+   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 4922\nplayerDiscord : 1226472675971436614\nplayerName : Jason Palmer┃Visum\nplayerCharacter : Jason Palmer\nplayerId : 362532\nvehiclePlate : AY4705SJ\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576498472545419425",
+   "t": "2026-11-29T07:22:05.780000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 4922\nplayerDiscord : 1226472675971436614\nplayerName : Jason Palmer┃Visum\nplayerCharacter : Jason Palmer\nplayerId : 362532\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576471042061373492",
+   "t": "2026-11-29T05:33:05.843000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nfin de service (Oil RoxWood)\nplayerNetId : 3384\nplayerDiscord : 1227697834501869629\nplayerName : Qteiko\nplayerCharacter : Idriss Corleone\nplayerId : 369038\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576470544625311805",
+   "t": "2026-11-29T05:31:07.245000+00:00",
+   "auteur": "Logs - Vente run",
+   "texte": "Vente run\nVente de 486x Pétrole Raffiné pour 4860$ par Idriss Corleone. 2430$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": 4860,
+   "type": "vente"
+  },
+  {
+   "id": "1576468021843730435",
+   "t": "2026-11-29T05:21:05.767000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **162x Pétrole Raffiné** par Idriss Corleone\njobId : 76\njobName : Oil RoxWood",
+   "nom": "162x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576463995588583478",
+   "t": "2026-11-29T05:05:05.833000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **324x Pétrole Raffiné** par Idriss Corleone\njobId : 76\njobName : Oil RoxWood",
+   "nom": "324x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576457707685286079",
+   "t": "2026-11-29T04:40:06.680000+00:00",
+   "auteur": "Logs- Spawn un véhicule",
+   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 3384\nplayerDiscord : 1227697834501869629\nplayerName : Qteiko\nplayerCharacter : Idriss Corleone\nplayerId : 369038\nvehiclePlate : XP1606YE\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576457704984150078",
+   "t": "2026-11-29T04:40:06.036000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 3384\nplayerDiscord : 1227697834501869629\nplayerName : Qteiko\nplayerCharacter : Idriss Corleone\nplayerId : 369038\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576446631606493255",
+   "t": "2026-11-29T03:56:05.937000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nfin de service (Oil RoxWood)\nplayerNetId : 4177\nplayerDiscord : 1409952610408202301\nplayerName : Carter Junior\nplayerCharacter : Junior Carter\nplayerId : 385224\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1576444877481316504",
+   "t": "2026-11-29T03:49:07.721000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **324x Pétrole Raffiné** par Damien Mienda\njobId : 76\njobName : Oil RoxWood",
+   "nom": "324x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1576444370461270097",
+   "t": "2026-11-29T03:47:06.838000+00:00",
+   "auteur": "Logs - Vente run",
+   "texte": "Vente run\nVente de 330x Pétrole Raffiné pour 3300$ par Junior Carter. 1650$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": 3300,
+   "type": "vente"
+  },
+  {
+   "id": "1576442112541458525",
+   "t": "2026-11-29T03:38:08.508000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **250x Pétrole Raffiné** par Junior Carter\njobId : 76\njobName : Oil RoxWood",
+   "nom": "250x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
   {
    "id": "1576441095171342367",
    "t": "2026-11-29T03:34:05.948000+00:00",
@@ -3361,1646 +5001,6 @@
    "quantite": null,
    "montant": null,
    "type": "autre"
-  },
-  {
-   "id": "1576287835047071899",
-   "t": "2026-11-28T17:25:05.887000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 144x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.85, 6518.86, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 67\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil\nCoffre\na retiré 42x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.37, 6519.07, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 67\nplayerDiscord : 198789252329373706\nplayerNa",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576287616402325605",
-   "t": "2026-11-28T17:24:13.758000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 326x Pétrole Raffiné pour 3260$ par John Doé. 1630$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 3260,
-   "type": "vente"
-  },
-  {
-   "id": "1576287589944791388",
-   "t": "2026-11-28T17:24:07.450000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 26x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1815.74, 6565.96, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : weapon_petrolcan\nCoffre\na retiré 21x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1815.64, 6565.04, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\np",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576287357597122691",
-   "t": "2026-11-28T17:23:12.054000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **320x Pétrole Raffiné** par Idriss Corleone\njobId : 76\njobName : Oil RoxWood",
-   "nom": "320x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576287339334865093",
-   "t": "2026-11-28T17:23:07.700000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 5x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1815.85, 6565.79, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1247\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : weapon_petrolcan\nCoffre\na retiré 148x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.02, 6517.81, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1071\nplayerDiscord : 2218215222250045",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576287085864689918",
-   "t": "2026-11-28T17:22:07.268000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 148x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.02, 6517.81, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1071\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nitemId : refinedoil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576287037626122291",
-   "t": "2026-11-28T17:21:55.767000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 144x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1849.71, 6514.64, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1247\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : refinedoil\nCoffre\na retiré 5x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.44, 6564.94, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1292\nplayerDiscord : 593431852291850281\npla",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576286841865248937",
-   "t": "2026-11-28T17:21:09.094000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 30x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.04, 6566.14, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1292\nplayerDiscord : 593431852291850281\nplayerName : BoldFish7448\nplayerCharacter : Tyler Collins\nplayerId : 209236\nitemId : weapon_petrolcan\nCoffre\na retiré 30x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.14, 6566.35, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1292\nplayerDiscord : 593431852291850281\n",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "depot"
-  },
-  {
-   "id": "1576286827453743297",
-   "t": "2026-11-28T17:21:05.658000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nvehiclePlate : CT2926BI\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576286577548861657",
-   "t": "2026-11-28T17:20:06.076000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 36x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1814.45, 6565.57, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1247\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : weapon_petrolcan\nCoffre\na retiré 36x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1814.45, 6565.57, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1247\nplayerDiscord : 9485422214293791",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576286102569091192",
-   "t": "2026-11-28T17:18:12.832000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **326x Pétrole Raffiné** par John Doé\njobId : 76\njobName : Oil RoxWood\nCraft\nFabrication de **152x Pétrole Raffiné** par Luc Rouza\njobId : 76\njobName : Oil RoxWood",
-   "nom": "326x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576286088887279757",
-   "t": "2026-11-28T17:18:09.570000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 32x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3084.66, 6814.93, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1247\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : oil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "depot"
-  },
-  {
-   "id": "1576285846548652063",
-   "t": "2026-11-28T17:17:11.792000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 649x Pétrole Raffiné pour 6490$ par Maruis Caplant. 3245$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 6490,
-   "type": "vente"
-  },
-  {
-   "id": "1576285824901714163",
-   "t": "2026-11-28T17:17:06.631000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 31x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3084.66, 6814.93, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1247\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : oil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "depot"
-  },
-  {
-   "id": "1576285572194902047",
-   "t": "2026-11-28T17:16:06.381000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 6x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3084.66, 6814.93, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1247\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : oil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "depot"
-  },
-  {
-   "id": "1576285326362804478",
-   "t": "2026-11-28T17:15:07.770000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **322x Pétrole Raffiné** par Billy Badav\njobId : 76\njobName : Oil RoxWood",
-   "nom": "322x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576285068031168641",
-   "t": "2026-11-28T17:14:06.179000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 30x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1815.34, 6566.70, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1292\nplayerDiscord : 593431852291850281\nplayerName : BoldFish7448\nplayerCharacter : Tyler Collins\nplayerId : 209236\nitemId : weapon_petrolcan\nCoffre\na retiré 30x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1815.34, 6566.70, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1292\nplayerDiscord : 593431852291850281\n",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576284817350463500",
-   "t": "2026-11-28T17:13:06.412000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 1211\nplayerDiscord : 1261436866180288512\nplayerName : FuzzyNewt6110\nplayerCharacter : Santiago Morales\nplayerId : 385722\nvehiclePlate : BM4391ZM\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576284815395917837",
-   "t": "2026-11-28T17:13:05.946000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 1211\nplayerDiscord : 1261436866180288512\nplayerName : FuzzyNewt6110\nplayerCharacter : Santiago Morales\nplayerId : 385722\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576284567214629118",
-   "t": "2026-11-28T17:12:06.775000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 72x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13846)\nposition : -3084.69, 6814.88, 44.73\ntargetPosition : -3084.39, 6815.87, 43.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1247\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : oil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "depot"
-  },
-  {
-   "id": "1576284565948076193",
-   "t": "2026-11-28T17:12:06.473000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 1292\nplayerDiscord : 593431852291850281\nplayerName : BoldFish7448\nplayerCharacter : Tyler Collins\nplayerId : 209236\nvehiclePlate : AS5715VX\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576284562559082728",
-   "t": "2026-11-28T17:12:05.665000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 1292\nplayerDiscord : 593431852291850281\nplayerName : BoldFish7448\nplayerCharacter : Tyler Collins\nplayerId : 209236\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576283307484905525",
-   "t": "2026-11-28T17:07:06.432000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 898\nplayerDiscord : 612206513200562196\nplayerName : LoudCat8750\nplayerCharacter : Gérard Smith\nplayerId : 273365\nvehiclePlate : FE3726MZ\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576283304703959105",
-   "t": "2026-11-28T17:07:05.769000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 898\nplayerDiscord : 612206513200562196\nplayerName : LoudCat8750\nplayerCharacter : Gérard Smith\nplayerId : 273365\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576283099334181156",
-   "t": "2026-11-28T17:06:16.805000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **324x Pétrole Raffiné** par Maruis Caplant\njobId : 76\njobName : Oil RoxWood",
-   "nom": "324x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576283069122482240",
-   "t": "2026-11-28T17:06:09.602000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 149x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.07, 6517.91, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1071\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nitemId : refinedoil\nCoffre\na retiré 27x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.07, 6517.91, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1071\nplayerDiscord : 221821522225004544\nplaye",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576283055465701608",
-   "t": "2026-11-28T17:06:06.346000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 1247\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576282809855643749",
-   "t": "2026-11-28T17:05:07.788000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 149x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.07, 6517.91, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1071\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nitemId : refinedoil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576282297492185212",
-   "t": "2026-11-28T17:03:05.631000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 1194\nplayerDiscord : 1313315762336694342\nplayerName : QuietCat4294\nplayerCharacter : Twin mayer\nplayerId : 268014\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576282051580137686",
-   "t": "2026-11-28T17:02:07.001000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 1194\nplayerDiscord : 1313315762336694342\nplayerName : QuietCat4294\nplayerCharacter : Twin mayer\nplayerId : 268014\nvehiclePlate : UO6382TD\njobId : 76\njobName : Oil RoxWood\nSpawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 1194\nplayerDiscord : 1313315762336694342\nplayerName : QuietCat4294\nplayerCharacter : Twin mayer\nplayerId : 268014\nvehiclePlate : YN6253GU\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576281308756180993",
-   "t": "2026-11-28T16:59:09.898000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 641x Pétrole Raffiné pour 6410$ par Jack Berthier. 3205$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 6410,
-   "type": "vente"
-  },
-  {
-   "id": "1576280314488299703",
-   "t": "2026-11-28T16:55:12.846000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 320x Pétrole Raffiné pour 3200$ par Idriss Corleone. 1600$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 3200,
-   "type": "vente"
-  },
-  {
-   "id": "1576280058367053998",
-   "t": "2026-11-28T16:54:11.782000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **326x Pétrole Raffiné** par Luc Rouza\njobId : 76\njobName : Oil RoxWood",
-   "nom": "326x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576280038167412939",
-   "t": "2026-11-28T16:54:06.966000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 153x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.72, 6514.56, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 83\nplayerDiscord : 487891709821190145\nplayerName : IcyNewt9023\nplayerCharacter : Luc Rouza\nplayerId : 382769\nitemId : refinedoil\nCoffre\ndépot de 20x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.86, 6514.72, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 83\nplayerDiscord : 487891709821190145\nplay",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576279790657478718",
-   "t": "2026-11-28T16:53:07.955000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 153x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.24, 6514.42, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 83\nplayerDiscord : 487891709821190145\nplayerName : IcyNewt9023\nplayerCharacter : Luc Rouza\nplayerId : 382769\nitemId : refinedoil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576278794342244556",
-   "t": "2026-11-28T16:49:10.415000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **314x Pétrole Raffiné** par Jack Berthier\njobId : 76\njobName : Oil RoxWood",
-   "nom": "314x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576278529417417017",
-   "t": "2026-11-28T16:48:07.252000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 141x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.80, 6518.99, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 67\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil\nCoffre\na retiré 45x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.20, 6519.09, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 67\nplayerDiscord : 198789252329373706\nplayerNa",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576278523772145716",
-   "t": "2026-11-28T16:48:05.906000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 1116\nplayerDiscord : 988932341441372221\nplayerName : MoodyCrab8085\nplayerCharacter : Billy Badav\nplayerId : 215302\nvehiclePlate : ZG7875QV\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576278522769444956",
-   "t": "2026-11-28T16:48:05.667000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 1116\nplayerDiscord : 988932341441372221\nplayerName : MoodyCrab8085\nplayerCharacter : Billy Badav\nplayerId : 215302\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576278273636306985",
-   "t": "2026-11-28T16:47:06.269000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 141x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.33, 6519.64, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 67\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576278030979047555",
-   "t": "2026-11-28T16:46:08.415000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **320x Pétrole Raffiné** par Idriss Corleone\njobId : 76\njobName : Oil RoxWood",
-   "nom": "320x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576277265786863761",
-   "t": "2026-11-28T16:43:05.979000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 1071\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nvehiclePlate : IL4818AV\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576277013000356002",
-   "t": "2026-11-28T16:42:05.710000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 1071\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576276297854750751",
-   "t": "2026-11-28T16:39:15.206000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 173x Pétrole Raffiné pour 1730$ par John Doé. 865$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 1730,
-   "type": "vente"
-  },
-  {
-   "id": "1576275291771240619",
-   "t": "2026-11-28T16:35:15.337000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 153x Pétrole Raffiné pour 1530$ par John Doé. 765$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 1530,
-   "type": "vente"
-  },
-  {
-   "id": "1576273994108108821",
-   "t": "2026-11-28T16:30:05.950000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 83\nplayerDiscord : 487891709821190145\nplayerName : IcyNewt9023\nplayerCharacter : Luc Rouza\nplayerId : 382769\nvehiclePlate : AY0298ZV\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576273506784649329",
-   "t": "2026-11-28T16:28:09.763000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **326x Pétrole Raffiné** par Luc Rouza\njobId : 76\njobName : Oil RoxWood\nCraft\nFabrication de **326x Pétrole Raffiné** par John Doé\njobId : 76\njobName : Oil RoxWood",
-   "nom": "326x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576273244040990884",
-   "t": "2026-11-28T16:27:07.120000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 153x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.71, 6515.02, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 83\nplayerDiscord : 487891709821190145\nplayerName : IcyNewt9023\nplayerCharacter : Luc Rouza\nplayerId : 382769\nitemId : refinedoil\nCoffre\ndépot de 153x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.51, 6514.65, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 83\nplayerDiscord : 487891709821190145\npla",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576272736009855087",
-   "t": "2026-11-28T16:25:05.996000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nfin de service (Oil RoxWood)\nplayerNetId : 315\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576272240830447726",
-   "t": "2026-11-28T16:23:07.936000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 149x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.31, 6517.69, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 315\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nitemId : refinedoil\nCoffre\na retiré 26x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.39, 6565.28, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\npl",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576272231040950415",
-   "t": "2026-11-28T16:23:05.602000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nfin de service (Oil RoxWood)\nplayerNetId : 280\nplayerDiscord : 1409952610408202301\nplayerName : Carter Junior\nplayerCharacter : Junior Carter\nplayerId : 385224\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576271752479375431",
-   "t": "2026-11-28T16:21:11.504000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 330x Pétrole Raffiné pour 3300$ par Junior Carter. 1650$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 3300,
-   "type": "vente"
-  },
-  {
-   "id": "1576271742727356648",
-   "t": "2026-11-28T16:21:09.179000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **324x Pétrole Raffiné** par Maruis Caplant\njobId : 76\njobName : Oil RoxWood",
-   "nom": "324x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576271478679281675",
-   "t": "2026-11-28T16:20:06.225000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 833\nplayerDiscord : 1227697834501869629\nplayerName : Qteiko\nplayerCharacter : Idriss Corleone\nplayerId : 369038\nvehiclePlate : AY4705SJ\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576271224852455555",
-   "t": "2026-11-28T16:19:05.708000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 833\nplayerDiscord : 1227697834501869629\nplayerName : Qteiko\nplayerCharacter : Idriss Corleone\nplayerId : 369038\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576270473816178871",
-   "t": "2026-11-28T16:16:06.647000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 26x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.88, 6566.25, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : weapon_petrolcan\nCoffre\na retiré 21x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.88, 6566.25, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\np",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576270243016212523",
-   "t": "2026-11-28T16:15:11.620000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 649x Pétrole Raffiné pour 6490$ par Jack Berthier. 3245$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 6490,
-   "type": "vente"
-  },
-  {
-   "id": "1576270236989005865",
-   "t": "2026-11-28T16:15:10.183000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **330x Pétrole Raffiné** par Junior Carter\njobId : 76\njobName : Oil RoxWood",
-   "nom": "330x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576270224913731749",
-   "t": "2026-11-28T16:15:07.304000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 26x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.88, 6566.25, 16.61\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : weapon_petrolcan\nCoffre\na retiré 26x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.88, 6566.25, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\np",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576268711893934232",
-   "t": "2026-11-28T16:09:06.572000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 21x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.02, 6565.42, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : weapon_petrolcan",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576268458994171981",
-   "t": "2026-11-28T16:08:06.276000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 26x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.02, 6565.42, 16.61\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : weapon_petrolcan\nCoffre\na retiré 26x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.02, 6565.42, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\np",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576267468115288185",
-   "t": "2026-11-28T16:04:10.032000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **324x Pétrole Raffiné** par Jack Berthier\njobId : 76\njobName : Oil RoxWood",
-   "nom": "324x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576267202993193256",
-   "t": "2026-11-28T16:03:06.822000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 149x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.66, 6518.87, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 67\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil\nCoffre\na retiré 149x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.55, 6519.03, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 67\nplayerDiscord : 198789252329373706\nplayerN",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576266696614871302",
-   "t": "2026-11-28T16:01:06.092000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 1x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1815.63, 6566.22, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : weapon_petrolcan",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576266473033306285",
-   "t": "2026-11-28T16:00:12.786000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 326x Pétrole Raffiné pour 3260$ par John Doé. 1630$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 3260,
-   "type": "vente"
-  },
-  {
-   "id": "1576266447825543244",
-   "t": "2026-11-28T16:00:06.776000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 26x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1815.82, 6565.96, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : weapon_petrolcan\nCoffre\na retiré 26x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1815.82, 6565.96, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\np",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576264943572095059",
-   "t": "2026-11-28T15:54:08.134000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 26x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.87, 6517.66, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 315\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nitemId : refinedoil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576264723941425237",
-   "t": "2026-11-28T15:53:15.770000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **326x Pétrole Raffiné** par Luc Rouza\njobId : 76\njobName : Oil RoxWood\nCraft\nFabrication de **324x Pétrole Raffiné** par Maruis Caplant\njobId : 76\njobName : Oil RoxWood\nCraft\nFabrication de **326x Pétrole Raffiné** par John Doé\njobId : 76\njobName : Oil RoxWood",
-   "nom": "326x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576264705352278062",
-   "t": "2026-11-28T15:53:11.338000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 152x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.02, 6514.84, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 83\nplayerDiscord : 487891709821190145\nplayerName : IcyNewt9023\nplayerCharacter : Luc Rouza\nplayerId : 382769\nitemId : refinedoil\nCoffre\ndépot de 152x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.45, 6514.92, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 83\nplayerDiscord : 487891709821190145\npla",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576263682235695341",
-   "t": "2026-11-28T15:49:07.408000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 33x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.01, 6565.86, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : weapon_petrolcan\nCoffre\na retiré 25x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.27, 6565.53, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\np",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576263445957845055",
-   "t": "2026-11-28T15:48:11.075000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 330x Pétrole Raffiné pour 3300$ par Junior Carter. 1650$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 3300,
-   "type": "vente"
-  },
-  {
-   "id": "1576263426307661858",
-   "t": "2026-11-28T15:48:06.390000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 39x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.69, 6565.81, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : weapon_petrolcan\nCoffre\na retiré 39x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.55, 6565.74, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\npl",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576261933424976105",
-   "t": "2026-11-28T15:42:10.459000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **330x Pétrole Raffiné** par Junior Carter\njobId : 76\njobName : Oil RoxWood",
-   "nom": "330x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576261914865172674",
-   "t": "2026-11-28T15:42:06.034000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 25x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1815.74, 6565.50, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : weapon_petrolcan\nCoffre\na retiré 39x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.59, 6566.47, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\npl",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576261662896554047",
-   "t": "2026-11-28T15:41:05.960000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 5x Carte de visite du coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1840.39, 6523.94, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : businessCard\nCoffre\ndépot de 5x Carte de visite dans le coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1840.39, 6523.94, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\npl",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "depot"
-  },
-  {
-   "id": "1576261416787124397",
-   "t": "2026-11-28T15:40:07.283000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 20x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1840.31, 6523.96, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : weapon_petrolcan\nCoffre\na retiré 5x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1840.39, 6523.94, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\npl",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576260937529168113",
-   "t": "2026-11-28T15:38:13.019000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 647x Pétrole Raffiné pour 6470$ par Jack Berthier. 3235$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 6470,
-   "type": "vente"
-  },
-  {
-   "id": "1576260407792894074",
-   "t": "2026-11-28T15:36:06.720000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 39x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.40, 6565.86, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : weapon_petrolcan\nCoffre\na retiré 33x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.40, 6565.86, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\npl",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576260170365935770",
-   "t": "2026-11-28T15:35:10.113000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 39x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.40, 6565.86, 16.71\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : weapon_petrolcan\nCoffre\na retiré 39x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.40, 6565.86, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\npl",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576260158344921350",
-   "t": "2026-11-28T15:35:07.247000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 315\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nvehiclePlate : IL4818AV\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576259404678963329",
-   "t": "2026-11-28T15:32:07.559000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 147x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.95, 6518.12, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 315\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nitemId : refinedoil\nCoffre\ndépot de 147x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.95, 6518.12, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 315\nplayerDiscord : 221821522225004",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576259161396748430",
-   "t": "2026-11-28T15:31:09.556000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **320x Pétrole Raffiné** par Maruis Caplant\njobId : 76\njobName : Oil RoxWood",
-   "nom": "320x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576259149417943249",
-   "t": "2026-11-28T15:31:06.700000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 25x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.43, 6567.19, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : weapon_petrolcan\nCoffre\na retiré 1x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.43, 6567.19, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\npl",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576258392308195381",
-   "t": "2026-11-28T15:28:06.191000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 7\nplayerDiscord : 1288909147080757319\nplayerName : SoggyBeetle8372\nplayerCharacter : John Doé\nplayerId : 385223\nvehiclePlate : DO6888RF\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576258390085079083",
-   "t": "2026-11-28T15:28:05.661000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 7\nplayerDiscord : 1288909147080757319\nplayerName : SoggyBeetle8372\nplayerCharacter : John Doé\nplayerId : 385223\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576257918070689793",
-   "t": "2026-11-28T15:26:13.124000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **178x Pétrole Raffiné** par Jack Berthier\njobId : 76\njobName : Oil RoxWood",
-   "nom": "178x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576257904120692801",
-   "t": "2026-11-28T15:26:09.798000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 32x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.69, 6519.27, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 67\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576257673316409356",
-   "t": "2026-11-28T15:25:14.770000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **58x Pétrole Raffiné** par Luc Rouza\njobId : 76\njobName : Oil RoxWood",
-   "nom": "58x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576257657579380768",
-   "t": "2026-11-28T15:25:11.018000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 22x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.35, 6514.73, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 83\nplayerDiscord : 487891709821190145\nplayerName : IcyNewt9023\nplayerCharacter : Luc Rouza\nplayerId : 382769\nitemId : refinedoil\nCoffre\na retiré 147x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.72, 6518.99, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 67\nplayerDiscord : 198789252329373706\nplayerNam",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576257389022281761",
-   "t": "2026-11-28T15:24:06.989000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 152x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1844.81, 6514.67, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 83\nplayerDiscord : 487891709821190145\nplayerName : IcyNewt9023\nplayerCharacter : Luc Rouza\nplayerId : 382769\nitemId : refinedoil\nCoffre\ndépot de 152x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.22, 6515.18, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 83\nplayerDiscord : 487891709821190145\npla",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576256900734132376",
-   "t": "2026-11-28T15:22:10.572000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **268x Pétrole Raffiné** par Luc Rouza\njobId : 76\njobName : Oil RoxWood",
-   "nom": "268x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576256383156883629",
-   "t": "2026-11-28T15:20:07.172000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 39x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.07, 6565.93, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : weapon_petrolcan\nCoffre\na retiré 33x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.07, 6565.93, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\npl",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576256132505145606",
-   "t": "2026-11-28T15:19:07.412000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 39x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.07, 6565.93, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : weapon_petrolcan",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576256130525429880",
-   "t": "2026-11-28T15:19:06.940000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 25x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1815.56, 6566.02, 16.63\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nitemId : weapon_petrolcan\nCoffre\na retiré 25x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1815.56, 6566.02, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 308\nplayerDiscord : 826526979204841482\np",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "depot"
-  },
-  {
-   "id": "1576255625103413319",
-   "t": "2026-11-28T15:17:06.438000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\nvehiclePlate : AY0298ZV\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576255622070927513",
-   "t": "2026-11-28T15:17:05.715000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 308\nplayerDiscord : 826526979204841482\nplayerName : JumpyNewt1770\nplayerCharacter : Diego Herrera\nplayerId : 231487\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576255386510692696",
-   "t": "2026-11-28T15:16:09.553000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 280\nplayerDiscord : 1409952610408202301\nplayerName : Carter Junior\nplayerCharacter : Junior Carter\nplayerId : 385224\nvehiclePlate : AS5715VX\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576255118842667090",
-   "t": "2026-11-28T15:15:05.736000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 280\nplayerDiscord : 1409952610408202301\nplayerName : Carter Junior\nplayerCharacter : Junior Carter\nplayerId : 385224\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576254617862279410",
-   "t": "2026-11-28T15:13:06.293000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 315\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576253873000030365",
-   "t": "2026-11-28T15:10:08.704000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 38x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.13, 6565.49, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : weapon_petrolcan\nCoffre\na retiré 38x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1816.13, 6565.49, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 73\nplayerDiscord : 707695913187016785\npl",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576253615004188813",
-   "t": "2026-11-28T15:09:07.193000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 115\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nvehiclePlate : WG4999VM\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576253608570126580",
-   "t": "2026-11-28T15:09:05.659000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 115\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576253358618976430",
-   "t": "2026-11-28T15:08:06.066000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 73\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576253113847779541",
-   "t": "2026-11-28T15:07:07.708000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 83\nplayerDiscord : 487891709821190145\nplayerName : IcyNewt9023\nplayerCharacter : Luc Rouza\nplayerId : 382769\nvehiclePlate : XP1606YE\njobId : 76\njobName : Oil RoxWood\nSpawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 67\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nvehiclePlate : GB1899JF\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576253109200621733",
-   "t": "2026-11-28T15:07:06.600000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 67\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\njobId : 76\njobName : Oil RoxWood\nPrise de service\nprise de service (Oil RoxWood)\nplayerNetId : 83\nplayerDiscord : 487891709821190145\nplayerName : IcyNewt9023\nplayerCharacter : Luc Rouza\nplayerId : 382769\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576250832238813255",
-   "t": "2026-11-28T14:58:03.730000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **290x Pétrole Raffiné** par Jack Berthier\njobId : 76\njobName : Oil RoxWood",
-   "nom": "290x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576250816380014714",
-   "t": "2026-11-28T14:57:59.949000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 6027\nplayerDiscord : 1313315762336694342\nplayerName : QuietCat4294\nplayerCharacter : Twin mayer\nplayerId : 268014\nvehiclePlate : BM4391ZM\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576250316628820159",
-   "t": "2026-11-28T14:56:00.799000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 472x Pétrole Raffiné pour 4720$ par Twin mayer. 2360$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 4720,
-   "type": "vente"
-  },
-  {
-   "id": "1576248801125994528",
-   "t": "2026-11-28T14:49:59.475000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 5247\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nvehiclePlate : WG4999VM\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576248307670585586",
-   "t": "2026-11-28T14:48:01.826000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **158x Pétrole Raffiné** par Twin mayer\njobId : 76\njobName : Oil RoxWood",
-   "nom": "158x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576247793432010764",
-   "t": "2026-11-28T14:45:59.222000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nfin de service (Oil RoxWood)\nplayerNetId : 5189\nplayerDiscord : 1409952610408202301\nplayerName : Carter Junior\nplayerCharacter : Junior Carter\nplayerId : 385224\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576247548157501495",
-   "t": "2026-11-28T14:45:00.744000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 326x Pétrole Raffiné pour 3260$ par John Doé. 1630$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 3260,
-   "type": "vente"
-  },
-  {
-   "id": "1576247300550951023",
-   "t": "2026-11-28T14:44:01.710000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 330x Pétrole Raffiné pour 3300$ par Junior Carter. 1650$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 3300,
-   "type": "vente"
-  },
-  {
-   "id": "1576247050977157161",
-   "t": "2026-11-28T14:43:02.207000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 500x Pétrole Raffiné pour 5000$ par Booskap Ba. 2500$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 5000,
-   "type": "vente"
-  },
-  {
-   "id": "1576245560887742475",
-   "t": "2026-11-28T14:37:06.942000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **330x Pétrole Raffiné** par Junior Carter\njobId : 76\njobName : Oil RoxWood",
-   "nom": "330x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576245292422922381",
-   "t": "2026-11-28T14:36:02.935000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **326x Pétrole Raffiné** par John Doé\njobId : 76\njobName : Oil RoxWood",
-   "nom": "326x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576245041712726207",
-   "t": "2026-11-28T14:35:03.161000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 142x Pétrole Raffiné pour 1420$ par Booskap Ba. 710$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 1420,
-   "type": "vente"
-  },
-  {
-   "id": "1576244796262187142",
-   "t": "2026-11-28T14:34:04.641000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **250x Pétrole Raffiné** par Luc Rouza\njobId : 76\njobName : Oil RoxWood",
-   "nom": "250x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576244787323863146",
-   "t": "2026-11-28T14:34:02.510000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 22x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.72, 6514.98, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5975\nplayerDiscord : 487891709821190145\nplayerName : IcyNewt9023\nplayerCharacter : Luc Rouza\nplayerId : 382769\nitemId : refinedoil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576244537557262357",
-   "t": "2026-11-28T14:33:02.961000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **106x Pétrole Raffiné** par Twin mayer\njobId : 76\njobName : Oil RoxWood",
-   "nom": "106x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576244533002244129",
-   "t": "2026-11-28T14:33:01.875000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 78x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.79, 6518.36, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5247\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nitemId : refinedoil\nCoffre\ndépot de 152x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.82, 6515.09, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5975\nplayerDiscord : 48789170982119",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576244291225911470",
-   "t": "2026-11-28T14:32:04.231000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 648x Pétrole Raffiné pour 6480$ par Jack Berthier. 3240$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 6480,
-   "type": "vente"
-  },
-  {
-   "id": "1576244281847578838",
-   "t": "2026-11-28T14:32:01.995000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 16x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.79, 6518.39, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5247\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nitemId : refinedoil\nCoffre\ndépot de 115x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.79, 6518.36, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5247\nplayerDiscord : 22182152222500",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576243779587801234",
-   "t": "2026-11-28T14:30:02.247000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 157x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.25, 6517.71, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 6062\nplayerDiscord : 513525283719217152\nplayerName : BoldSnaily0553\nplayerCharacter : Booskap Ba\nplayerId : 385179\nitemId : refinedoil\nCoffre\na retiré 157x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.55, 6517.93, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 6062\nplayerDiscord : 513525283719217152\nplaye",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576243535106146407",
-   "t": "2026-11-28T14:29:03.958000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **60x Pétrole Raffiné** par Booskap Ba\njobId : 76\njobName : Oil RoxWood",
-   "nom": "60x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576243525446799493",
-   "t": "2026-11-28T14:29:01.655000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 157x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.02, 6517.91, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 6062\nplayerDiscord : 513525283719217152\nplayerName : BoldSnaily0553\nplayerCharacter : Booskap Ba\nplayerId : 385179\nitemId : refinedoil\nCoffre\na retiré 157x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.36, 6517.54, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 6062\nplayerDiscord : 513525283719217152\n",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576243286031736954",
-   "t": "2026-11-28T14:28:04.574000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **108x Pétrole Raffiné** par Maruis Caplant\njobId : 76\njobName : Oil RoxWood",
-   "nom": "108x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576243267505361077",
-   "t": "2026-11-28T14:28:00.157000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 157x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.86, 6517.85, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 6062\nplayerDiscord : 513525283719217152\nplayerName : BoldSnaily0553\nplayerCharacter : Booskap Ba\nplayerId : 385179\nitemId : refinedoil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576243019781242924",
-   "t": "2026-11-28T14:27:01.095000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **208x Pétrole Raffiné** par Twin mayer\njobId : 76\njobName : Oil RoxWood",
-   "nom": "208x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576242784564813895",
-   "t": "2026-11-28T14:26:05.015000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 1x Bidon d'essence du coffre de l'entreprise (Oil RoxWood) (13838)\nposition : -1841.70, 6521.74, 16.73\ntargetPosition : -1842.58, 6521.16, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 1053366471574687844\nplayerName : SlowMouse3303\nplayerCharacter : Emma Collins-rodriguez\nplayerId : 227799\nitemId : weapon_petrolcan",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576242272138432794",
-   "t": "2026-11-28T14:24:02.843000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **268x Pétrole Raffiné** par Booskap Ba\njobId : 76\njobName : Oil RoxWood",
-   "nom": "268x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576242015836966925",
-   "t": "2026-11-28T14:23:01.736000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **140x Bidon d'essence** par Laurent Roquel\njobId : 76\njobName : Oil RoxWood\nCraft\nFabrication de **76x Pétrole Raffiné** par Luc Rouza\njobId : 76\njobName : Oil RoxWood",
-   "nom": "140x Bidon d'essence",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576241763360841883",
-   "t": "2026-11-28T14:22:01.541000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **1090x Bidon d'essence** par Emma Collins-rodriguez\njobId : 76\njobName : Oil RoxWood\nCraft\nFabrication de **708x Bidon d'essence** par William Rodriguez-collins\njobId : 76\njobName : Oil RoxWood\nCraft\nFabrication de **216x Pétrole Raffiné** par Maruis Caplant\njobId : 76\njobName : Oil RoxWood",
-   "nom": "1090x Bidon d'essence",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576241760227565574",
-   "t": "2026-11-28T14:22:00.794000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 1x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1812.65, 6571.53, 16.91\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5392\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : weapon_petrolcan\nCoffre\na retiré 1x Kiwi Bellini du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1815.05, 6567.13, 16.73\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 10533664715746878",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "depot"
-  },
-  {
-   "id": "1576241652505518190",
-   "t": "2026-11-28T14:21:35.111000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 2x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1812.66, 6571.54, 16.91\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5392\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : refinedoil\nCoffre\ndépot de 17x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.74, 6571.31, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 1053366471574687844",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576241512336064515",
-   "t": "2026-11-28T14:21:01.692000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **324x Pétrole Raffiné** par Jack Berthier\njobId : 76\njobName : Oil RoxWood",
-   "nom": "324x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576241509190213741",
-   "t": "2026-11-28T14:21:00.942000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 28x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.81, 6518.69, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 6071\nplayerDiscord : 198789252329373706\nplayerName : Jack Berthier\nplayerCharacter : Jack Berthier\nplayerId : 276642\nitemId : refinedoil\nCoffre\na retiré 1x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1812.65, 6571.53, 16.91\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5392\nplayerDiscord : 707695913187016785\nplayer",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576241271075377215",
-   "t": "2026-11-28T14:20:04.171000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 35x Fer du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : 235844738656239616\nplayerName : QuickBeetle4997\nplayerCharacter : William Rodriguez-collins\nplayerId : 46658\nitemId : iron\nCoffre\na retiré 148x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1844.86, 6518.93, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 6071\nplayerDiscord : 198789252329373706\nplayerNam",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576241133770510417",
-   "t": "2026-11-28T14:19:31.435000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 13x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1812.63, 6571.53, 16.91\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5392\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : weapon_petrolcan\nCoffre\na retiré 20x Fer du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1812.65, 6571.53, 16.91\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5392\nplayerDiscord : 707695913187016785\nplaye",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576241008323068108",
-   "t": "2026-11-28T14:19:01.526000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 35x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1812.66, 6571.54, 16.91\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5392\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : weapon_petrolcan\nCoffre\na retiré 25x Fer du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1812.65, 6571.53, 16.91\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5392\nplayerDiscord : 707695913187016785\nplaye",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576240760380985438",
-   "t": "2026-11-28T14:18:02.412000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 28x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : 235844738656239616\nplayerName : QuickBeetle4997\nplayerCharacter : William Rodriguez-collins\nplayerId : 46658\nitemId : weapon_petrolcan\nCoffre\na retiré 60x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : ",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576240508248793091",
-   "t": "2026-11-28T14:17:02.299000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 37x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.74, 6571.31, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 1053366471574687844\nplayerName : SlowMouse3303\nplayerCharacter : Emma Collins-rodriguez\nplayerId : 227799\nitemId : weapon_petrolcan\nCoffre\na retiré 74x Fer du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.75, 6571.31, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 105336647157468",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576240255982510238",
-   "t": "2026-11-28T14:16:02.154000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 28x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : 235844738656239616\nplayerName : QuickBeetle4997\nplayerCharacter : William Rodriguez-collins\nplayerId : 46658\nitemId : weapon_petrolcan\nCoffre\na retiré 60x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : ",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576239999459004572",
-   "t": "2026-11-28T14:15:00.994000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 37x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.75, 6571.31, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 1053366471574687844\nplayerName : SlowMouse3303\nplayerCharacter : Emma Collins-rodriguez\nplayerId : 227799\nitemId : weapon_petrolcan\nCoffre\na retiré 74x Fer du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.76, 6571.31, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 105336647157468",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576239753018220632",
-   "t": "2026-11-28T14:14:02.238000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 1x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : 235844738656239616\nplayerName : QuickBeetle4997\nplayerCharacter : William Rodriguez-collins\nplayerId : 46658\nitemId : weapon_petrolcan\nCoffre\ndépot de 29x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscor",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576239490182422710",
-   "t": "2026-11-28T14:12:59.573000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 6027\nplayerDiscord : 1313315762336694342\nplayerName : QuietCat4294\nplayerCharacter : Twin mayer\nplayerId : 268014\nvehiclePlate : DO6888RF\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576239244857581584",
-   "t": "2026-11-28T14:12:01.083000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 33x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : 235844738656239616\nplayerName : QuickBeetle4997\nplayerCharacter : William Rodriguez-collins\nplayerId : 46658\nitemId : weapon_petrolcan\nCoffre\na retiré 60x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : ",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576239000291778792",
-   "t": "2026-11-28T14:11:02.774000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **385x Bidon d'essence** par Laurent Roquel\njobId : 76\njobName : Oil RoxWood",
-   "nom": "385x Bidon d'essence",
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1576238740752302198",
-   "t": "2026-11-28T14:10:00.895000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 37x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.74, 6571.31, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 1053366471574687844\nplayerName : SlowMouse3303\nplayerCharacter : Emma Collins-rodriguez\nplayerId : 227799\nitemId : weapon_petrolcan\nCoffre\na retiré 74x Fer du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.75, 6571.31, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 105336647157468",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576238489492783218",
-   "t": "2026-11-28T14:09:00.990000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 27x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : 235844738656239616\nplayerName : QuickBeetle4997\nplayerCharacter : William Rodriguez-collins\nplayerId : 46658\nitemId : weapon_petrolcan\nCoffre\na retiré 60x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : ",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576238241789640736",
-   "t": "2026-11-28T14:08:01.933000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 70x Fer du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1812.63, 6571.53, 16.91\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5392\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : iron\nCoffre\na retiré 70x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1812.65, 6571.53, 16.91\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5392\nplayerDiscord : 707695913187016785\nplayerName : ShySpider",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576237991662194810",
-   "t": "2026-11-28T14:07:02.298000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 326x Pétrole Raffiné pour 3260$ par John Doé. 1630$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 3260,
-   "type": "vente"
-  },
-  {
-   "id": "1576237988575187142",
-   "t": "2026-11-28T14:07:01.562000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 37x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.74, 6571.31, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 1053366471574687844\nplayerName : SlowMouse3303\nplayerCharacter : Emma Collins-rodriguez\nplayerId : 227799\nitemId : weapon_petrolcan\nCoffre\na retiré 74x Fer du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.74, 6571.31, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 105336647157468",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576237501830529195",
-   "t": "2026-11-28T14:05:05.513000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 330x Pétrole Raffiné pour 3300$ par Junior Carter. 1650$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 3300,
-   "type": "vente"
-  },
-  {
-   "id": "1576237491638374462",
-   "t": "2026-11-28T14:05:03.083000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 37x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.74, 6571.31, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 1053366471574687844\nplayerName : SlowMouse3303\nplayerCharacter : Emma Collins-rodriguez\nplayerId : 227799\nitemId : weapon_petrolcan\nCoffre\na retiré 74x Fer du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.76, 6571.31, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 105336647157468",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576236990645534773",
-   "t": "2026-11-28T14:03:03.637000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **326x Pétrole Raffiné** par Luc Rouza\njobId : 76\njobName : Oil RoxWood",
-   "nom": "326x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576236986988232859",
-   "t": "2026-11-28T14:03:02.765000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 152x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13837)\nposition : -1845.32, 6514.80, 16.73\ntargetPosition : -1845.91, 6514.70, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5975\nplayerDiscord : 487891709821190145\nplayerName : IcyNewt9023\nplayerCharacter : Luc Rouza\nplayerId : 382769\nitemId : refinedoil\nCoffre\na retiré 60x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : 235844738656239616\nplaye",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576236918281216051",
-   "t": "2026-11-28T14:02:46.384000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 35x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1812.66, 6571.54, 16.91\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5392\nplayerDiscord : 707695913187016785\nplayerName : ShySpider2463\nplayerCharacter : Laurent Roquel\nplayerId : 282695\nitemId : weapon_petrolcan\nCoffre\na retiré 70x Fer du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1812.65, 6571.53, 16.91\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5392\nplayerDiscord : 707695913187016785\nplaye",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576236741038309389",
-   "t": "2026-11-28T14:02:04.126000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 37x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.76, 6571.31, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 1053366471574687844\nplayerName : SlowMouse3303\nplayerCharacter : Emma Collins-rodriguez\nplayerId : 227799\nitemId : weapon_petrolcan\nCoffre\na retiré 74x Fer du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1811.74, 6571.29, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5541\nplayerDiscord : 105336647157468",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576236492026544140",
-   "t": "2026-11-28T14:01:04.757000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **326x Pétrole Raffiné** par John Doé\njobId : 76\njobName : Oil RoxWood",
-   "nom": "326x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576236483252195451",
-   "t": "2026-11-28T14:01:02.665000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 30x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : 235844738656239616\nplayerName : QuickBeetle4997\nplayerCharacter : William Rodriguez-collins\nplayerId : 46658\nitemId : weapon_petrolcan\nCoffre\na retiré 60x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : ",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576236238015569991",
-   "t": "2026-11-28T14:00:04.196000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **92x Pétrole Raffiné** par Maruis Caplant\njobId : 76\njobName : Oil RoxWood",
-   "nom": "92x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576236231992287437",
-   "t": "2026-11-28T14:00:02.760000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 26x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13840)\nposition : -1843.95, 6518.02, 16.73\ntargetPosition : -1843.83, 6518.10, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5247\nplayerDiscord : 221821522225004544\nplayerName : LoudBat8434\nplayerCharacter : Maruis Caplant\nplayerId : 385893\nitemId : refinedoil\nCoffre\ndépot de 34x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1812.66, 6571.54, 16.91\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5392\nplayerDiscord : 707695913187016",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1576235982104035427",
-   "t": "2026-11-28T13:59:03.182000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 28x Bidon d'essence dans le coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : 235844738656239616\nplayerName : QuickBeetle4997\nplayerCharacter : William Rodriguez-collins\nplayerId : 46658\nitemId : weapon_petrolcan\nCoffre\na retiré 60x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13843)\nposition : -1813.21, 6573.17, 16.90\ntargetPosition : -1815.66, 6565.56, 15.98\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 5532\nplayerDiscord : ",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
   }
  ]
 }
