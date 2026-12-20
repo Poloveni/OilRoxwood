@@ -1,7 +1,37 @@
 {
- "maj": "2026-12-20T01:20:31.314261Z",
+ "maj": "2026-12-20T06:54:36.006994Z",
  "salon": "1245400913473179732",
  "messages": [
+  {
+   "id": "1584019389529718795",
+   "t": "2026-12-20T01:27:32.121000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nfin de service (Oil RoxWood)\nplayerNetId : 1533\nplayerDiscord : 962762613513682955\nplayerName : DustyBeetle9321\nplayerCharacter : Abdoul Aziz\nplayerId : 289644\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1584019152153350257",
+   "t": "2026-12-20T01:26:35.526000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **322x Pétrole Raffiné** par Abdoul Aziz\njobId : 76\njobName : Oil RoxWood",
+   "nom": "322x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
+  {
+   "id": "1584018889660956718",
+   "t": "2026-12-20T01:25:32.943000+00:00",
+   "auteur": "Logs - Coffre",
+   "texte": "Coffre\ndépot de 144x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1851.30, 6515.49, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1533\nplayerDiscord : 962762613513682955\nplayerName : DustyBeetle9321\nplayerCharacter : Abdoul Aziz\nplayerId : 289644\nitemId : refinedoil\nCoffre\ndépot de 144x Pétrole Raffiné dans le coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1851.34, 6515.34, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 1533\nplayerDiscord : 962762613513",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
   {
    "id": "1584016369517723801",
    "t": "2026-12-20T01:15:32.094000+00:00",
@@ -4971,36 +5001,6 @@
    "quantite": null,
    "montant": null,
    "type": "raffinage"
-  },
-  {
-   "id": "1583806196404719699",
-   "t": "2026-12-19T11:20:22.919000+00:00",
-   "auteur": "Logs- Spawn un véhicule",
-   "texte": "Spawn véhicule\nSpawn d'un véhicule appartenant à l'entreprise: gbvoyagerb\nplayerNetId : 6341\nplayerDiscord : 863552116550795294\nplayerName : JumpyFrog1780\nplayerCharacter : Sam Berton\nplayerId : 387432\nvehiclePlate : DO6888RF\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1583806194169028619",
-   "t": "2026-12-19T11:20:22.386000+00:00",
-   "auteur": "Logs - Prise de service",
-   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 6341\nplayerDiscord : 863552116550795294\nplayerName : JumpyFrog1780\nplayerCharacter : Sam Berton\nplayerId : 387432\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "autre"
-  },
-  {
-   "id": "1583805962408693761",
-   "t": "2026-12-19T11:19:27.130000+00:00",
-   "auteur": "Logs - Vente run",
-   "texte": "Vente run\nVente de 650x Pétrole Raffiné pour 6500$ par David Scoop. 3250$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
-   "nom": null,
-   "quantite": null,
-   "montant": 6500,
-   "type": "vente"
   }
  ]
 }
