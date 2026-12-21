@@ -1,7 +1,47 @@
 {
- "maj": "2026-12-21T00:25:16.186778Z",
+ "maj": "2026-12-21T06:03:15.276103Z",
  "salon": "1245400913473179732",
  "messages": [
+  {
+   "id": "1584397848378740885",
+   "t": "2026-12-21T02:31:23.742000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nprise de service (Oil RoxWood)\nplayerNetId : 5912\nplayerDiscord : 599592683048009749\nplayerName : Ayeroz_\nplayerCharacter : Edoardo Cruz\nplayerId : 80829\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1584370668315607152",
+   "t": "2026-12-21T00:43:23.510000+00:00",
+   "auteur": "Logs - Prise de service",
+   "texte": "Prise de service\nfin de service (Oil RoxWood)\nplayerNetId : 4732\nplayerDiscord : 413361386651910144\nplayerName : Shin\nplayerCharacter : Valentino Adkins\nplayerId : 376651\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": null,
+   "type": "autre"
+  },
+  {
+   "id": "1584370186369110111",
+   "t": "2026-12-21T00:41:28.605000+00:00",
+   "auteur": "Logs - Vente run",
+   "texte": "Vente run\nVente de 490x Pétrole Raffiné pour 4900$ par Valentino Adkins. 2450$ pour la société\nitemId : refinedoil\njobId : 76\njobName : Oil RoxWood",
+   "nom": null,
+   "quantite": null,
+   "montant": 4900,
+   "type": "vente"
+  },
+  {
+   "id": "1584367921365393439",
+   "t": "2026-12-21T00:32:28.586000+00:00",
+   "auteur": "Logs - Crafts",
+   "texte": "Craft\nFabrication de **164x Pétrole Raffiné** par Valentino Adkins\njobId : 76\njobName : Oil RoxWood",
+   "nom": "164x Pétrole Raffiné",
+   "quantite": null,
+   "montant": null,
+   "type": "raffinage"
+  },
   {
    "id": "1584363392414781473",
    "t": "2026-12-21T00:14:28.800000+00:00",
@@ -4961,46 +5001,6 @@
    "quantite": null,
    "montant": null,
    "type": "raffinage"
-  },
-  {
-   "id": "1584215684118741028",
-   "t": "2026-12-20T14:27:32.398000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\na retiré 82x Pétrole Raffiné du coffre de l'entreprise (Oil RoxWood) (13848)\nposition : -1851.20, 6513.97, 16.73\ntargetPosition : -1850.63, 6515.15, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 7203\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : refinedoil",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1584215447564329022",
-   "t": "2026-12-20T14:26:35.999000+00:00",
-   "auteur": "Logs - Crafts",
-   "texte": "Craft\nFabrication de **78x Pétrole Raffiné** par Abdoul Aziz\njobId : 76\njobName : Oil RoxWood",
-   "nom": "78x Pétrole Raffiné",
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1584215435572813894",
-   "t": "2026-12-20T14:26:33.140000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 60x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1839.88, 6523.17, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 7203\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : oil\nCoffre\ndépot de 60x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1839.88, 6523.17, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 7203\nplayerDiscord : 948542221429379112\nplayer",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "raffinage"
-  },
-  {
-   "id": "1584215182736105534",
-   "t": "2026-12-20T14:25:32.859000+00:00",
-   "auteur": "Logs - Coffre",
-   "texte": "Coffre\ndépot de 193x Bouteille d'eau dans le coffre de l'entreprise (Oil RoxWood) (13845)\nposition : -1851.78, 6502.64, 16.24\ntargetPosition : -1851.46, 6502.05, 15.75\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 7203\nplayerDiscord : 948542221429379112\nplayerName : SleepyMoth4273\nplayerCharacter : Stella Collins\nplayerId : 232050\nitemId : bt_eau\nCoffre\ndépot de 60x Pétrole Brut dans le coffre de l'entreprise (Oil RoxWood) (13842)\nposition : -1839.88, 6523.17, 16.73\ntargetPosition : -1840.85, 6523.94, 15.74\njobId : 76\njobName : Oil RoxWood\nplayerNetId : 7203\nplayerDiscord : 948542221429379112",
-   "nom": null,
-   "quantite": null,
-   "montant": null,
-   "type": "depot"
   }
  ]
 }
